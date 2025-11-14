@@ -920,7 +920,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
 
     /* Popup Box - Modern Glass Style */
     .popup-content {
-      background: rgba(255, 255, 255, 0.2);
+      background: rgb(0 0 0 / 20%);
       backdrop-filter: blur(20px);
       border: 1px solid rgba(255, 255, 255, 0.3);
       padding: 30px 25px;
@@ -942,15 +942,19 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
     }
 
     .popup-content h2 {
-      font-size: 24px;
+      font-size: 40px;
       margin-bottom: 12px;
+      margin-top: 12px;
       color: #fff;
+      font-family: "GlitterySnowfall", sans-serif;
     }
 
     .popup-content p {
-      font-size: 15px;
-      line-height: 1.6;
-      color: #f1f1f1;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #f1f1f1;
+    text-align: justify;
+    
     }
 
     .close-btn {
@@ -1015,6 +1019,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="lokwanPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://img.freepik.com/free-photo/wheat-grains-bowl-wheat-popcorn-bowl-wheat-seed-rustic_114579-1316.jpg?semt=ais_incoming&w=740&q=80" alt="Wheat Lokwan">
       <h2>Wheat Lokwan</h2>
       <p>Lokwan Wheat is known for its high protein and fiber content.  
       It produces soft chapatis and provides long-lasting energy.</p>
@@ -1024,6 +1029,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="sharbatiPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://organicshandy.com/wp-content/uploads/2018/07/155286486-612x612.jpg" alt="Wheat Lokwan">
       <h2>Wheat Sharbati</h2>
       <p>Sharbati Wheat is a premium variety grown in Madhya Pradesh.  
       It is naturally sweet, soft, and rich in essential nutrients.</p>
@@ -1033,6 +1039,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="khapliPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://thenaturespalm.in/cdn/shop/files/Khapliwheatwebpic-4.webp?v=1744833333" alt="Wheat Lokwan">
       <h2>Wheat Khapli</h2>
       <p>Khapli (Emmer) Wheat is an ancient grain rich in fiber and low in gluten.  
       It aids digestion and helps regulate blood sugar levels.</p>
@@ -1042,6 +1049,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="sellaPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://cpimg.tistatic.com/7572477/b/1/1121-golden-sella-rice.jpg" alt="Wheat Lokwan">
       <h2>Rice (Basmati) 1121 Golden Sella</h2>
       <p>This rice variety is aromatic, long-grained, and rich in nutrients.  
       It is ideal for biryanis and festive dishes.</p>
@@ -1051,6 +1059,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="kolamPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://chheda.store/wp-content/uploads/2021/06/KOLAM-A-AND-AAA.jpg" alt="Wheat Lokwan">
       <h2>Rice (Kolam)</h2>
       <p>Kolam Rice is medium-grained and aromatic.  
       It’s soft, lightweight, and perfect for daily meals.</p>
@@ -1060,6 +1069,7 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
   <div class="popup-overlay" id="basmatiPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://img.freepik.com/free-photo/top-view-raw-rice-inside-plate-dark-desk_179666-27235.jpg?semt=ais_incoming&w=740&q=80" alt="Wheat Lokwan">
       <h2>Rice (Basmati)</h2>
       <p>Basmati Rice is known for its fragrance and long slender grains.  
       It’s a perfect choice for traditional Indian delicacies.</p>
@@ -1117,25 +1127,12 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
                                 </h5>
                                 <div class="sb-content">
                                     <ul class="category-list">
-                                        <li class="item">
-                                            <a href="#cards-section">Wheat Lokwan</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#cards-section">Wheat Sharbati</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#cards-section">Wheat Khapli</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#cards-section">Rice (Basmati)1121 golden sella
-                                            </a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#cards-section">Rice (Kolam)</a>
-                                        </li>
-                                         <li class="item">
-                                            <a href="#cards-section">Rice (Basmati) </a>
-                                        </li>
+                                          <li class="item"><a href="#" id="wheatLokwanLink">Wheat Lokwan</a></li>
+                                          <li class="item"><a href="#" id="wheatSharbatiLink">Wheat Sharbati</a></li>
+                                          <li class="item"><a href="#" id="wheatKhapliLink">Wheat Khapli</a></li>
+                                          <li class="item"><a href="#" id="riceGoldenSellaLink">Rice (Basmati) 1121 Golden Sella</a></li>
+                                          <li class="item"><a href="#" id="riceKolamLink">Rice (Kolam)</a></li>
+                                          <li class="item"><a href="#" id="riceBasmatiLink">Rice (Basmati)</a></li>
                                         <!-- <li class="item">
                                             <a href="#cards-section">Ragi</a>
                                         </li>
@@ -1145,6 +1142,99 @@ Each batch is carefully inspected, cleaned, and tested at various stages of proc
                                     </ul>
                                 </div>
                             </div>
+
+
+
+<!-- POPUPS -->
+<div class="popup-overlay" id="wheatLokwanPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://img.freepik.com/free-photo/wheat-grains-bowl-wheat-popcorn-bowl-wheat-seed-rustic_114579-1316.jpg?semt=ais_incoming&w=740&q=80" alt="Wheat Lokwan">
+      <h2>Wheat Lokwan</h2>
+      <p>Lokwan Wheat is known for its high protein and fiber content.  
+      It produces soft chapatis and provides long-lasting energy.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="wheatSharbatiPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://organicshandy.com/wp-content/uploads/2018/07/155286486-612x612.jpg" alt="Wheat Lokwan">
+      <h2>Wheat Sharbati</h2>
+      <p>Sharbati Wheat is a premium variety grown in Madhya Pradesh.  
+      It is naturally sweet, soft, and rich in essential nutrients.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="wheatKhapliPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://thenaturespalm.in/cdn/shop/files/Khapliwheatwebpic-4.webp?v=1744833333" alt="Wheat Lokwan">
+      <h2>Wheat Khapli</h2>
+      <p>Khapli (Emmer) Wheat is an ancient grain rich in fiber and low in gluten.  
+      It aids digestion and helps regulate blood sugar levels.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="riceGoldenSellaPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://cpimg.tistatic.com/7572477/b/1/1121-golden-sella-rice.jpg" alt="Wheat Lokwan">
+      <h2>Rice (Basmati) 1121 Golden Sella</h2>
+      <p>This rice variety is aromatic, long-grained, and rich in nutrients.  
+      It is ideal for biryanis and festive dishes.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="riceKolamPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://chheda.store/wp-content/uploads/2021/06/KOLAM-A-AND-AAA.jpg" alt="Wheat Lokwan">
+      <h2>Rice (Kolam)</h2>
+      <p>Kolam Rice is medium-grained and aromatic.  
+      It’s soft, lightweight, and perfect for daily meals.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="riceBasmatiPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://img.freepik.com/free-photo/top-view-raw-rice-inside-plate-dark-desk_179666-27235.jpg?semt=ais_incoming&w=740&q=80" alt="Wheat Lokwan">
+      <h2>Rice (Basmati)</h2>
+      <p>Basmati Rice is known for its fragrance and long slender grains.  
+      It’s a perfect choice for traditional Indian delicacies.</p>
+  </div>
+</div>
+
+<!-- JS FUNCTIONALITY -->
+<script>
+  const items = [
+    { link: 'wheatLokwanLink', popup: 'wheatLokwanPopup' },
+    { link: 'wheatSharbatiLink', popup: 'wheatSharbatiPopup' },
+    { link: 'wheatKhapliLink', popup: 'wheatKhapliPopup' },
+    { link: 'riceGoldenSellaLink', popup: 'riceGoldenSellaPopup' },
+    { link: 'riceKolamLink', popup: 'riceKolamPopup' },
+    { link: 'riceBasmatiLink', popup: 'riceBasmatiPopup' }
+  ];
+
+  items.forEach(({ link, popup }) => {
+    const linkEl = document.getElementById(link);
+    const popupEl = document.getElementById(popup);
+    const closeBtn = popupEl.querySelector('.close-btn');
+
+    linkEl.addEventListener('click', (e) => {
+      e.preventDefault();
+      popupEl.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => popupEl.classList.remove('active'));
+    popupEl.addEventListener('click', (e) => {
+      if (e.target === popupEl) popupEl.classList.remove('active');
+    });
+  });
+</script>
+
+
 <div class="offer-box">
     <div class="offer-list">
         <div class="offer-wrap wow fadeInUp" data-wow-delay="0s">

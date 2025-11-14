@@ -913,7 +913,7 @@
 
     /* Popup Box - Modern Glass Style */
     .popup-content {
-      background: rgba(255, 255, 255, 0.2);
+      background: rgb(0 0 0 / 20%);
       backdrop-filter: blur(20px);
       border: 1px solid rgba(255, 255, 255, 0.3);
       padding: 30px 25px;
@@ -935,15 +935,19 @@
     }
 
     .popup-content h2 {
-      font-size: 24px;
+      font-size: 40px;
       margin-bottom: 12px;
+      margin-top: 12px;
       color: #fff;
+      font-family: "GlitterySnowfall", sans-serif;
     }
 
     .popup-content p {
-      font-size: 15px;
-      line-height: 1.6;
-      color: #f1f1f1;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #f1f1f1;
+    text-align: justify;
+    
     }
 
     .close-btn {
@@ -1008,6 +1012,7 @@
   <div class="popup-overlay" id="basilPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://media.istockphoto.com/id/689061604/photo/basil-seeds-in-spoon.jpg?s=612x612&w=0&k=20&c=U9V-KiWuUxiu8VjT-XeIZp09a8Gsfib95q_6yko_6nc=" alt="Basil Seeds">
       <h2>Basil Seeds</h2>
       <p>Basil Seeds are rich in fiber and essential minerals.  
       They help in cooling the body, aiding digestion, and managing weight effectively.</p>
@@ -1017,6 +1022,7 @@
   <div class="popup-overlay" id="chiaPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://www.eatright.org/-/media/images/eatright-articles/eatright-article-thumbnails/whatarechiaseeds_600x450.jpg?h=450&w=600&rev=7040a2d467744f61884b0d6910ac6bb4&hash=CB0D1D2EBA7E59D5FEE6D4615748133B" alt="Chia Seeds">
       <h2>Chia Seeds</h2>
       <p>Chia Seeds are packed with omega-3, antioxidants, and calcium.  
       They boost energy, heart health, and improve digestion naturally.</p>
@@ -1026,6 +1032,7 @@
   <div class="popup-overlay" id="flaxPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://www.dryfruitsgallery.com/wp-content/uploads/2024/01/Flax-Seeds-Weight-Loss.jpg" alt="Chia Seeds">
       <h2>Flax Seeds</h2>
       <p>Flax Seeds are known for their omega-3 fatty acids and lignans.  
       They support healthy skin, reduce cholesterol, and enhance digestion.</p>
@@ -1035,6 +1042,7 @@
   <div class="popup-overlay" id="pumpkinPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://static.toiimg.com/thumb/msid-117732800,imgsize-2492660,width-400,resizemode-4/117732800.jpg" alt="Chia Seeds">
       <h2>Pumpkin Seeds</h2>
       <p>Pumpkin Seeds are rich in protein, iron, and zinc.  
       They help strengthen immunity and improve heart health.</p>
@@ -1044,6 +1052,7 @@
   <div class="popup-overlay" id="sunflowerPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://img.freepik.com/free-photo/black-sunflower-seeds-heart-shaped-board-white-background-top-view_176474-5189.jpg?semt=ais_incoming&w=740&q=80" alt="Chia Seeds">
       <h2>Sunflower Seeds</h2>
       <p>Sunflower Seeds are full of vitamin E, antioxidants, and healthy fats.  
       They promote glowing skin and support overall wellness.</p>
@@ -1053,6 +1062,7 @@
   <div class="popup-overlay" id="watermelonPopup">
     <div class="popup-content">
       <button class="close-btn">&times;</button>
+      <img src="https://femina.wwmindia.com/thumb/content/2020/feb/watermelon-seeds-01-thumb1582265978.jpg?width=1280&height=720" alt="Chia Seeds">
       <h2>Watermelon Seeds</h2>
       <p>Watermelon Seeds are high in magnesium, zinc, and healthy fats.  
       They improve metabolism and help maintain strong bones and heart health.</p>
@@ -1278,34 +1288,12 @@
                                 </h5>
                                 <div class="sb-content">
                                     <ul class="category-list">
-                                        <li class="item">
-                                            <a href="#">Basil Seeds</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Chia Seeds</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Flax Seed</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">
-
-                                                Pumpkin Seeds
-                                            </a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">
-
-                                                sunflower seeds
-                                            </a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">
-
-                                                Watermelon seeds
-                                            </a>
-                                        </li>
-
+                                        <li class="item"><a href="#" id="basilLink">Basil Seeds</a></li>
+                                        <li class="item"><a href="#" id="chiaLink">Chia Seeds</a></li>
+                                        <li class="item"><a href="#" id="flaxLink">Flax Seed</a></li>
+                                        <li class="item"><a href="#" id="pumpkinLink">Pumpkin Seeds</a></li>
+                                        <li class="item"><a href="#" id="sunflowerLink">Sunflower Seeds</a></li>
+                                        <li class="item"><a href="#" id="watermelonLink">Watermelon Seeds</a></li>
                                         <!-- <li class="item">
                                             <a href="#">Swarna Raw</a>
                                         </li>
@@ -1332,6 +1320,100 @@
                                     </ul>
                                 </div>
                             </div>
+
+
+<!-- POPUPS -->
+<div class="popup-overlay" id="basilPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://media.istockphoto.com/id/689061604/photo/basil-seeds-in-spoon.jpg?s=612x612&w=0&k=20&c=U9V-KiWuUxiu8VjT-XeIZp09a8Gsfib95q_6yko_6nc=" alt="Basil Seeds">
+      <h2>Basil Seeds</h2>
+      <p>Basil Seeds are rich in fiber and essential minerals.  
+      They help in cooling the body, aiding digestion, and managing weight effectively.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="chiaPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://www.eatright.org/-/media/images/eatright-articles/eatright-article-thumbnails/whatarechiaseeds_600x450.jpg?h=450&w=600&rev=7040a2d467744f61884b0d6910ac6bb4&hash=CB0D1D2EBA7E59D5FEE6D4615748133B" alt="Chia Seeds">
+      <h2>Chia Seeds</h2>
+      <p>Chia Seeds are packed with omega-3, antioxidants, and calcium.  
+      They boost energy, heart health, and improve digestion naturally.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="flaxPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://www.dryfruitsgallery.com/wp-content/uploads/2024/01/Flax-Seeds-Weight-Loss.jpg" alt="Chia Seeds">
+      <h2>Flax Seeds</h2>
+      <p>Flax Seeds are known for their omega-3 fatty acids and lignans.  
+      They support healthy skin, reduce cholesterol, and enhance digestion.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="pumpkinPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://static.toiimg.com/thumb/msid-117732800,imgsize-2492660,width-400,resizemode-4/117732800.jpg" alt="Chia Seeds">
+      <h2>Pumpkin Seeds</h2>
+      <p>Pumpkin Seeds are rich in protein, iron, and zinc.  
+      They help strengthen immunity and improve heart health.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="sunflowerPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://img.freepik.com/free-photo/black-sunflower-seeds-heart-shaped-board-white-background-top-view_176474-5189.jpg?semt=ais_incoming&w=740&q=80" alt="Chia Seeds">
+      <h2>Sunflower Seeds</h2>
+      <p>Sunflower Seeds are full of vitamin E, antioxidants, and healthy fats.  
+      They promote glowing skin and support overall wellness.</p>
+  </div>
+</div>
+
+<div class="popup-overlay" id="watermelonPopup">
+  <div class="popup-content">
+    <button class="close-btn">&times;</button>
+    <img src="https://femina.wwmindia.com/thumb/content/2020/feb/watermelon-seeds-01-thumb1582265978.jpg?width=1280&height=720" alt="Chia Seeds">
+      <h2>Watermelon Seeds</h2>
+      <p>Watermelon Seeds are high in magnesium, zinc, and healthy fats.  
+      They improve metabolism and help maintain strong bones and heart health.</p>
+  </div>
+</div>
+
+
+<!-- JS -->
+<script>
+  const items = [
+    { link: 'basilLink', popup: 'basilPopup' },
+    { link: 'chiaLink', popup: 'chiaPopup' },
+    { link: 'flaxLink', popup: 'flaxPopup' },
+    { link: 'pumpkinLink', popup: 'pumpkinPopup' },
+    { link: 'sunflowerLink', popup: 'sunflowerPopup' },
+    { link: 'watermelonLink', popup: 'watermelonPopup' }
+  ];
+
+  items.forEach(({ link, popup }) => {
+    const linkEl = document.getElementById(link);
+    const popupEl = document.getElementById(popup);
+    const closeBtn = popupEl.querySelector('.close-btn');
+
+    linkEl.addEventListener('click', (e) => {
+      e.preventDefault();
+      popupEl.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => popupEl.classList.remove('active'));
+
+    popupEl.addEventListener('click', (e) => {
+      if (e.target === popupEl) popupEl.classList.remove('active');
+    });
+  });
+</script>
+
+
 <div class="offer-box">
     <div class="offer-list">
         <div class="offer-wrap wow fadeInUp" data-wow-delay="0s">

@@ -841,36 +841,221 @@ Our powdered spices bring both tradition and taste to your kitchen. From the fie
                                     }
                                 </style>
 
+
+  <style>
+    /* .card {
+      width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+      text-align: center;
+      background: #fff;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      position: relative;
+      z-index: 1;
+    } */
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    } */
+
+    /* .card h3 {
+      margin: 10px 0;
+      padding: 10px;
+      color: #333;
+    } */
+
+    /* Popup Styles */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+      z-index: 9999;
+      backdrop-filter: blur(5px);
+    }
+
+    .popup-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Popup Box - Modern Glass Style */
+    .popup-content {
+      background: rgb(0 0 0 / 20%);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 30px 25px;
+      border-radius: 20px;
+      width: 380px;
+      max-width: 90%;
+      text-align: center;
+      position: relative;
+      transform: scale(0.8);
+      transition: all 0.3s ease;
+      animation: popupOpen 0.4s forwards;
+      box-shadow: 0 8px 32px rgba(31, 38, 135, 0.3);
+      color: #fff;
+    }
+
+    @keyframes popupOpen {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .popup-content h2 {
+      font-size: 40px;
+      margin-bottom: 12px;
+      margin-top: 12px;
+      color: #fff;
+      font-family: "GlitterySnowfall", sans-serif;
+    }
+
+    .popup-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #f1f1f1;
+    text-align: justify;
+    
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 12px;
+      right: 15px;
+      background: rgba(255, 255, 255, 0.3);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .close-btn:hover {
+      background: rgba(255, 255, 255, 0.6);
+      color: #000;
+    }
+  </style>
+
+
+
                                 <div class="cards-container">
-                                    <div class="card">
-                                        <img src="https://elthecook.co.in/cdn/shop/products/haldi-powder.jpg?v=1602868426"
-                                            alt="Golden Retriever" class="card-image">
-                                        <h3 class="card-name">Haldi Powder</h3>
-                                    </div>
+                                      <!-- Haldi -->
+  <div class="card" id="haldiCard">
+    <img src="https://elthecook.co.in/cdn/shop/products/haldi-powder.jpg?v=1602868426" alt="Haldi Powder" class="card-image">
+    <h3 class="card-name">Haldi Powder</h3>
+  </div>
 
-                                    <div class="card">
-                                        <img src="https://suvo.co/cdn/shop/products/67722517_900x.jpg?v=1615778290"
-                                            alt="Persian Cat" class="card-image">
-                                        <h3 class="card-name">Jeera Powder</h3>
-                                    </div>
+  <!-- Jeera -->
+  <div class="card" id="jeeraCard">
+    <img src="https://suvo.co/cdn/shop/products/67722517_900x.jpg?v=1615778290" alt="Jeera Powder" class="card-image">
+    <h3 class="card-name">Jeera Powder</h3>
+  </div>
 
-                                    <div class="card">
-                                        <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/370979424/FT/QU/DF/8422271/red-mirchi-powder-500x500.webp"
-                                            alt="Parrot" class="card-image">
-                                        <h3 class="card-name">Mirchi Teja Powder </h3>
-                                    </div>
+  <!-- Mirchi Teja -->
+  <div class="card" id="mirchiTejaCard">
+    <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/370979424/FT/QU/DF/8422271/red-mirchi-powder-500x500.webp" alt="Mirchi Teja Powder" class="card-image">
+    <h3 class="card-name">Mirchi Teja Powder</h3>
+  </div>
 
-                                    <div class="card">
-                                        <img src="https://www.kashmironlinestore.com/cdn/shop/files/KASHMIRIREDCHILLI_1.jpg?v=1738835948"
-                                            alt="Rabbit" class="card-image">
-                                        <h3 class="card-name">Mirchi Kashmiri Powder</h3>
-                                    </div>
+  <!-- Mirchi Kashmiri -->
+  <div class="card" id="mirchiKashmiriCard">
+    <img src="https://www.kashmironlinestore.com/cdn/shop/files/KASHMIRIREDCHILLI_1.jpg?v=1738835948" alt="Mirchi Kashmiri Powder" class="card-image">
+    <h3 class="card-name">Mirchi Kashmiri Powder</h3>
+  </div>
 
-                                    <div class="card">
-                                        <img src="https://thumbs.dreamstime.com/b/coriander-powder-dhaniya-used-as-ingredient-some-food-also-said-to-be-alternative-herbal-medicine-62663705.jpg"
-                                            alt="Hamster" class="card-image">
-                                        <h3 class="card-name">Dhaniya Powder </h3>
-                                    </div>
+  <!-- Dhaniya -->
+  <div class="card" id="dhaniyaCard">
+    <img src="https://thumbs.dreamstime.com/b/coriander-powder-dhaniya-used-as-ingredient-some-food-also-said-to-be-alternative-herbal-medicine-62663705.jpg" alt="Dhaniya Powder" class="card-image">
+    <h3 class="card-name">Dhaniya Powder</h3>
+  </div>
+
+  <!-- POPUPS -->
+  <div class="popup-overlay" id="haldiPopup">
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <img src="https://elthecook.co.in/cdn/shop/products/haldi-powder.jpg?v=1602868426" alt="Haldi Powder">
+      <h2>Haldi Powder</h2>
+      <p>Haldi powder is a powerful antioxidant with anti-inflammatory properties, often used for flavor and natural healing.</p>
+    </div>
+  </div>
+
+  <div class="popup-overlay" id="jeeraPopup">
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <img src="https://suvo.co/cdn/shop/products/67722517_900x.jpg?v=1615778290" alt="Jeera Powder">
+      <h2>Jeera Powder</h2>
+      <p>Jeera powder adds earthy aroma and flavor to dishes while aiding digestion and boosting immunity.</p>
+    </div>
+  </div>
+
+  <div class="popup-overlay" id="mirchiTejaPopup">
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/370979424/FT/QU/DF/8422271/red-mirchi-powder-500x500.webp" alt="Mirchi Teja Powder">
+      <h2>Mirchi Teja Powder</h2>
+      <p>Mirchi Teja powder gives dishes vibrant color and strong spice, enhancing both taste and presentation.</p>
+    </div>
+  </div>
+
+  <div class="popup-overlay" id="mirchiKashmiriPopup">
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <img src="https://www.kashmironlinestore.com/cdn/shop/files/KASHMIRIREDCHILLI_1.jpg?v=1738835948" alt="Mirchi Kashmiri Powder">
+      <h2>Mirchi Kashmiri Powder</h2>
+      <p>Kashmiri Mirchi powder offers bright red color with mild heat, perfect for rich Indian gravies and curries.</p>
+    </div>
+  </div>
+
+  <div class="popup-overlay" id="dhaniyaPopup">
+    <div class="popup-content">
+      <button class="close-btn">&times;</button>
+      <img src="https://thumbs.dreamstime.com/b/coriander-powder-dhaniya-used-as-ingredient-some-food-also-said-to-be-alternative-herbal-medicine-62663705.jpg" alt="Dhaniya Powder">
+      <h2>Dhaniya Powder</h2>
+      <p>Dhaniya powder brings a citrusy, fresh flavor to recipes and helps improve digestion naturally.</p>
+    </div>
+  </div>
+
+  <!-- JS FUNCTIONALITY -->
+  <script>
+    const cards = [
+      { card: 'haldiCard', popup: 'haldiPopup' },
+      { card: 'jeeraCard', popup: 'jeeraPopup' },
+      { card: 'mirchiTejaCard', popup: 'mirchiTejaPopup' },
+      { card: 'mirchiKashmiriCard', popup: 'mirchiKashmiriPopup' },
+      { card: 'dhaniyaCard', popup: 'dhaniyaPopup' }
+    ];
+
+    cards.forEach(({ card, popup }) => {
+      const cardEl = document.getElementById(card);
+      const popupEl = document.getElementById(popup);
+      const closeBtn = popupEl.querySelector('.close-btn');
+
+      cardEl.addEventListener('click', () => popupEl.classList.add('active'));
+      closeBtn.addEventListener('click', () => popupEl.classList.remove('active'));
+      popupEl.addEventListener('click', e => {
+        if (e.target === popupEl) popupEl.classList.remove('active');
+      });
+    });
+  </script>
 
                                     <!-- <div class="card">
                                         <img src="https://sitarafoods.com/wp-content/uploads/2023/11/Telaga-Pindi.jpg"
@@ -940,22 +1125,11 @@ Our powdered spices bring both tradition and taste to your kitchen. From the fie
                                 </h5>
                                 <div class="sb-content">
                                     <ul class="category-list">
-                                        <li class="item">
-                                            <a href="#">Haldi Powder</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Jeera Powder</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Mirchi Teja Powder</a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Mirchi Kashmiri Powder
-                                            </a>
-                                        </li>
-                                        <li class="item">
-                                            <a href="#">Dhaniya Powder</a>
-                                        </li>
+                                            <li class="item"><a href="#" id="haldiLink">Haldi Powder</a></li>
+                                            <li class="item"><a href="#" id="jeeraPowderLink">Jeera Powder</a></li>
+                                            <li class="item"><a href="#" id="mirchiTejaPowderLink">Mirchi Teja Powder</a></li>
+                                            <li class="item"><a href="#" id="mirchiKashmiriPowderLink">Mirchi Kashmiri Powder</a></li>
+                                            <li class="item"><a href="#" id="dhaniyaPowderLink">Dhaniya Powder</a></li>
                                          <!-- <li class="item">
                                             <a href="#">White Seed </a>
                                         </li><li class="item">
@@ -986,6 +1160,86 @@ Our powdered spices bring both tradition and taste to your kitchen. From the fie
                                     </ul>
                                 </div>
                             </div>
+
+
+
+                            <!-- POPUPS -->
+
+<div class="popup-overlay" id="haldiPopup">
+    <div class="popup-content">
+        <button class="close-btn">&times;</button>
+        <img src="https://elthecook.co.in/cdn/shop/products/haldi-powder.jpg?v=1602868426" alt="Haldi Powder">
+      <h2>Haldi Powder</h2>
+      <p>Haldi powder is a powerful antioxidant with anti-inflammatory properties, often used for flavor and natural healing.</p>
+    </div>
+</div>
+
+<div class="popup-overlay" id="jeeraPowderPopup">
+    <div class="popup-content">
+        <button class="close-btn">&times;</button>
+        <img src="https://suvo.co/cdn/shop/products/67722517_900x.jpg?v=1615778290" alt="Jeera Powder">
+      <h2>Jeera Powder</h2>
+      <p>Jeera powder adds earthy aroma and flavor to dishes while aiding digestion and boosting immunity.</p>
+    </div>
+</div>
+
+<div class="popup-overlay" id="mirchiTejaPowderPopup">
+    <div class="popup-content">
+        <button class="close-btn">&times;</button>
+        <img src="https://5.imimg.com/data5/SELLER/Default/2023/12/370979424/FT/QU/DF/8422271/red-mirchi-powder-500x500.webp" alt="Mirchi Teja Powder">
+      <h2>Mirchi Teja Powder</h2>
+      <p>Mirchi Teja powder gives dishes vibrant color and strong spice, enhancing both taste and presentation.</p>
+    </div>
+</div>
+
+<div class="popup-overlay" id="mirchiKashmiriPowderPopup">
+    <div class="popup-content">
+        <button class="close-btn">&times;</button>
+        <img src="https://www.kashmironlinestore.com/cdn/shop/files/KASHMIRIREDCHILLI_1.jpg?v=1738835948" alt="Mirchi Kashmiri Powder">
+      <h2>Mirchi Kashmiri Powder</h2>
+      <p>Kashmiri Mirchi powder offers bright red color with mild heat, perfect for rich Indian gravies and curries.</p>
+    </div>
+</div>
+
+<div class="popup-overlay" id="dhaniyaPowderPopup">
+    <div class="popup-content">
+        <button class="close-btn">&times;</button>
+        <img src="https://thumbs.dreamstime.com/b/coriander-powder-dhaniya-used-as-ingredient-some-food-also-said-to-be-alternative-herbal-medicine-62663705.jpg" alt="Dhaniya Powder">
+      <h2>Dhaniya Powder</h2>
+      <p>Dhaniya powder brings a citrusy, fresh flavor to recipes and helps improve digestion naturally.</p>
+    </div>
+</div>
+
+<!-- JS FUNCTIONALITY -->
+<script>
+const items = [
+    { link: 'haldiLink', popup: 'haldiPopup' },
+    { link: 'jeeraPowderLink', popup: 'jeeraPowderPopup' },
+    { link: 'mirchiTejaPowderLink', popup: 'mirchiTejaPowderPopup' },
+    { link: 'mirchiKashmiriPowderLink', popup: 'mirchiKashmiriPowderPopup' },
+    { link: 'dhaniyaPowderLink', popup: 'dhaniyaPowderPopup' }
+];
+
+items.forEach(({ link, popup }) => {
+    const linkEl = document.getElementById(link);
+    const popupEl = document.getElementById(popup);
+    const closeBtn = popupEl.querySelector('.close-btn');
+
+    linkEl.addEventListener('click', (e) => {
+        e.preventDefault();
+        popupEl.classList.add('active');
+    });
+
+    closeBtn.addEventListener('click', () => popupEl.classList.remove('active'));
+
+    popupEl.addEventListener('click', (e) => {
+        if (e.target === popupEl) popupEl.classList.remove('active');
+    });
+});
+</script>
+
+
+
 <div class="offer-box">
     <div class="offer-list">
         <div class="offer-wrap wow fadeInUp" data-wow-delay="0s">
